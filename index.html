@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yashu Patel — Future AI Engineer, CSE (AI & ML) student and aspiring game developer.">
+<title>Yashu Patel | Future AI Engineer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#home">YP<span>.</span></a>
+  <button class="menu" aria-label="Open menu">☰</button>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">CSE • AI & ML • GAME DEVELOPMENT</div>
+    <h1>YASHU<br><span>PATEL</span></h1>
+    <p class="hero-role">Future AI Engineer</p>
+    <p class="hero-text">A curious computer science student who loves building practical software, exploring AI and turning ideas into interactive experiences.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="Yashu_Patel_CV.pdf" download>↓ Download CV</a>
+      <a class="btn ghost" href="#projects">Explore My Work</a>
+    </div>
+    <div class="mini-stats">
+      <div><strong>8.50</strong><span>CGPA</span></div>
+      <div><strong>03</strong><span>Projects</span></div>
+      <div><strong>40–50</strong><span>Students Reached</span></div>
+    </div>
+  </div>
+  <div class="hero-visual right-of-name">
+    <div class="orb"></div>
+    <div class="scanline"></div>
+    <div class="portrait-wrap">
+      <img src="assets/yashu-profile.jpeg" alt="Yashu Patel">
+    </div>
+    <div class="hud hud-1">AI / ML</div>
+    <div class="hud hud-2">C++</div>
+    <div class="hud hud-3">PYTHON</div>
+    <div class="hud hud-4">GAME DEV</div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="section-tag">01 / ABOUT</div>
+  <div class="split">
+    <div>
+      <h2>Building the future,<br><span>one project at a time.</span></h2>
+    </div>
+    <div class="photo-column glass">
+      <div class="photo-column-title">PROFILE PHOTO</div>
+      <div class="photo-preview">
+        <img id="editablePhoto" src="assets/yashu-profile.jpeg" alt="Your profile photo">
+      </div>
+      <label class="photo-upload">
+        <span>＋ Add / Change Photo</span>
+        <input id="photoInput" type="file" accept="image/*">
+      </label>
+      <p class="photo-note">Choose your photo from your computer. It will preview here instantly.</p>
+    </div>
+    <div class="about-copy">
+      <p>I am Yashu Patel, a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Lovely Professional University. I am currently in my 3rd semester.</p>
+      <p>I am passionate about game development and technology. I enjoy learning programming, exploring AI, and creating software that turns ideas into useful and engaging experiences.</p>
+      <p>My goal is to grow into a <b>Future AI Engineer</b> while continuing to explore game development, software development and practical AI solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section">
+  <div class="section-tag">02 / SKILLS</div>
+  <h2>My <span>toolkit</span></h2>
+  <div class="skill-grid">
+    <article class="glass"><small>PROGRAMMING</small><h3>C++</h3><p>Python · C</p></article>
+    <article class="glass"><small>WEB</small><h3>HTML · CSS</h3><p>JavaScript</p></article>
+    <article class="glass"><small>DATA / TOOLS</small><h3>MongoDB</h3><p>MS SQL Server</p></article>
+    <article class="glass"><small>PEOPLE SKILLS</small><h3>Leadership</h3><p>Teaching · Problem-solving · Adaptability · Creativity</p></article>
+  </div>
+  <div class="skill-line">
+    <span>C++</span><span>PYTHON</span><span>C</span><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>MONGODB</span><span>MS SQL SERVER</span>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="section-tag">03 / PROJECTS</div>
+  <h2>What I <span>build</span></h2>
+  <p class="section-lead">Every project below is taken from my CV. The cards explain what I built, how I built it, and what the project demonstrates.</p>
+
+  <div class="project-grid">
+    <article class="project featured reveal" data-repo-key="loan approval predictor">
+      <div class="project-number">01</div>
+      <div class="project-type">AI / MACHINE LEARNING · AUG 2026</div>
+      <h3>Loan Approval Predictor</h3>
+      <p class="project-summary">A machine-learning project that predicts whether a loan application is likely to be approved from applicant information.</p>
+      <div class="project-details">
+        <div><b>What I did</b><span>Cleaned, preprocessed and analysed applicant data using Pandas and NumPy.</span></div>
+        <div><b>How it works</b><span>Models are trained and evaluated using factors such as income, loan amount and credit history.</span></div>
+        <div><b>Improvement</b><span>Feature selection and data preprocessing were used to improve prediction performance.</span></div>
+      </div>
+      <div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Machine Learning</span></div>
+      <a class="repo-link" data-repo-link href="https://github.com/YashuPatel27" target="_blank">View on GitHub ↗</a>
+    </article>
+
+    <article class="project reveal" data-repo-key="lpu school ai emerging technologies">
+      <div class="project-number">02</div>
+      <div class="project-type">WEB DEVELOPMENT · MAR 2026</div>
+      <h3>LPU School of AI &amp; Emerging Technologies</h3>
+      <p class="project-summary">A responsive educational website presenting courses and information around AI, Data Science, Cybersecurity and Blockchain &amp; Web3.</p>
+      <div class="project-details">
+        <div><b>Interface</b><span>Built responsive layouts, course cards, hover effects and organised sections for a better user experience.</span></div>
+        <div><b>Interaction</b><span>Added navigation, a responsive mobile menu, welcome interaction and client-side contact-form validation.</span></div>
+        <div><b>Stack</b><span>HTML, CSS and JavaScript.</span></div>
+      </div>
+      <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      <a class="repo-link" data-repo-link href="https://github.com/YashuPatel27" target="_blank">View on GitHub ↗</a>
+    </article>
+
+    <article class="project reveal" data-repo-key="banking management system">
+      <div class="project-number">03</div>
+      <div class="project-type">SOFTWARE · JAN 2026</div>
+      <h3>Banking Management System</h3>
+      <p class="project-summary">A menu-driven C++ application designed to manage basic banking operations through account-based transactions.</p>
+      <div class="project-details">
+        <div><b>Core features</b><span>Account creation, deposits, withdrawals, account listing and balance management.</span></div>
+        <div><b>Programming</b><span>Arrays, loops, conditions, switch-case and string operations.</span></div>
+        <div><b>Security &amp; tracking</b><span>Password-protected account information with tracking for deposits, withdrawals and current balances.</span></div>
+      </div>
+      <div class="chips"><span>C++</span><span>Arrays</span><span>Loops</span><span>Switch-case</span></div>
+      <a class="repo-link" data-repo-link href="https://github.com/YashuPatel27" target="_blank">View on GitHub ↗</a>
+    </article>
+  </div>
+
+  <div class="github-panel glass reveal">
+    <div>
+      <div class="project-type">LIVE GITHUB</div>
+      <h3>My public repositories</h3>
+      <p>These cards are loaded directly from the public GitHub profile in the browser, so the portfolio can show the projects that are actually present on GitHub instead of inventing repository names.</p>
+    </div>
+    <a class="btn primary" href="https://github.com/YashuPatel27" target="_blank">Open GitHub ↗</a>
+  </div>
+  <div id="githubRepos" class="github-repos"></div>
+  <p id="githubStatus" class="github-status">Loading public repositories…</p>
+</section>
+
+<section id="evidence" class="section evidence-section">
+  <div class="section-tag">04 / PROOF</div>
+  <h2>Evidence of <span>growth</span></h2>
+  <p class="section-lead">Proof is kept separate from project descriptions so a visitor can see the supporting documents.</p>
+  <div class="evidence-grid">
+    <a class="evidence-card glass reveal" href="assets/python-certificate.pdf" target="_blank">
+      <div class="evidence-preview cert-preview">PY</div>
+      <div><small>CERTIFICATE · FEB 05, 2026</small><h3>Introduction to Python</h3><p>Saylor Academy certificate. The supplied certificate records 36 hours and a 98.42% grade.</p></div>
+      <b>View proof ↗</b>
+    </a>
+    <a class="evidence-card glass reveal" href="assets/cyber-security-certificate.pdf" target="_blank">
+      <div class="evidence-preview cert-preview">CS</div>
+      <div><small>CERTIFICATE · MAR 07, 2026</small><h3>Introduction to Cyber Security</h3><p>Infosys / Springboard course-completion certificate with verification QR code.</p></div>
+      <b>View proof ↗</b>
+    </a>
+    <a class="evidence-card glass reveal" href="assets/exercise-form-corrector-evidence.pdf" target="_blank">
+      <div class="evidence-preview report-preview">PDF</div>
+      <div><small>PROJECT DOCUMENTATION</small><h3>Exercise Form Corrector</h3><p>A separate project document available in my portfolio files: a sensor-based real-time posture monitoring and correction system using Arduino Uno.</p></div>
+      <b>View document ↗</b>
+    </a>
+    <div class="evidence-card glass reveal evidence-note">
+      <div class="evidence-preview">GH</div>
+      <div><small>LIVE SOURCE</small><h3>GitHub repositories</h3><p>The GitHub section below checks the public profile live and displays the repositories it can access.</p></div>
+      <a href="https://github.com/YashuPatel27" target="_blank">Open source ↗</a>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section">
+  <div class="section-tag">05 / EXPERIENCE</div>
+  <h2>Learning by <span>contributing</span></h2>
+  <div class="experience">
+    <div class="timeline-dot"></div>
+    <div>
+      <div class="project-type">JUL 2026 — AUG 2026</div>
+      <h3>WNS Cybersecurity Awareness Program</h3>
+      <p class="muted">Cybersecurity Awareness — CDP Project</p>
+      <p>Conducted cybersecurity awareness sessions for <strong>40–50 students of Class 8 and above</strong>. Explained online safety, cyber threats, phishing and safe internet practices in simple language.</p>
+      <div class="impact"><b>40–50</b><span>students reached</span><b>3+</b><span>communication strengths developed</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="section">
+  <div class="section-tag">06 / EDUCATION</div>
+  <h2>My <span>foundation</span></h2>
+  <div class="edu-card glass">
+    <div class="edu-year">AUG 2025 — PRESENT</div>
+    <div>
+      <h3>Bachelor of Technology</h3>
+      <p>Computer Science and Engineering (Artificial Intelligence & Machine Learning)</p>
+      <strong>Lovely Professional University · Phagwara, Punjab</strong>
+      <div class="edu-meta"><span>CGPA <b>8.50</b></span><span>Current semester <b>03</b></span></div>
+    </div>
+  </div>
+  <div class="edu-card glass">
+    <div class="edu-year">APR 2022 — MAY 2024</div>
+    <div>
+      <h3>Intermediate · PCM</h3>
+      <p>A.B.S Inter College, Lalganj Vaishali, Vaishali, Bihar</p>
+      <div class="edu-meta"><span>Percentage <b>72%</b></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="certificates" class="section">
+  <div class="section-tag">07 / CERTIFICATES</div>
+  <h2>Proof of <span>learning</span></h2>
+  <div class="cert-grid">
+    <a class="cert glass" href="assets/python-certificate.pdf" target="_blank">
+      <div class="cert-icon">PY</div><div><small>FEB 2026</small><h3>Introduction to Python</h3><p>Saylor Academy · 98.42% · 36 hours</p></div><span>↗</span>
+    </a>
+    <a class="cert glass" href="assets/cyber-security-certificate.pdf" target="_blank">
+      <div class="cert-icon">CS</div><div><small>MAR 2026</small><h3>Introduction to Cyber Security</h3><p>Infosys / Springboard</p></div><span>↗</span>
+    </a>
+    <div class="cert glass"><div class="cert-icon">AI</div><div><small>APR 2026</small><h3>Introduction Of A.I</h3><p>Infosys</p></div><span>✓</span></div>
+    <div class="cert glass"><div class="cert-icon">C++</div><div><small>MAY 2026</small><h3>C++</h3><p>NeoColab</p></div><span>✓</span></div>
+    <div class="cert glass"><div class="cert-icon">PY</div><div><small>DEC 2025</small><h3>Python</h3><p>Simplilearn</p></div><span>✓</span></div>
+  </div>
+</section>
+
+<section class="section strengths">
+  <div class="section-tag">08 / STRENGTHS</div>
+  <h2>How I <span>work</span></h2>
+  <div class="strength-grid">
+    <div><b>01</b><h3>ADAPTABLE</h3><p>Comfortable learning new tools and adjusting to new challenges.</p></div>
+    <div><b>02</b><h3>PROBLEM-SOLVER</h3><p>I break problems into smaller, workable steps.</p></div>
+    <div><b>03</b><h3>COMMUNICATOR</h3><p>Teaching others has strengthened my ability to explain ideas simply.</p></div>
+    <div><b>04</b><h3>CREATIVE</h3><p>I like exploring practical and user-focused ways to build solutions.</p></div>
+  </div>
+</section>
+
+<section class="future">
+  <div class="future-inner">
+    <div class="section-tag">09 / FUTURE</div>
+    <h2>LEARN → BUILD → <span>CREATE</span></h2>
+    <p>My goal is to build a career in AI and software development while exploring game development and creating technology that solves real-world problems.</p>
+    <a class="btn primary" href="Yashu_Patel_CV.pdf" download>↓ Download My CV</a>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="section-tag">10 / CONTACT</div>
+  <h2>Let's build something <span>interesting.</span></h2>
+  <div class="contact-grid">
+    <a href="mailto:fcyashu9321hp@gmail.com"><small>EMAIL</small><strong>fcyashu9321hp@gmail.com</strong></a>
+    <a href="tel:+919321061139"><small>MOBILE</small><strong>+91 9321061139</strong></a>
+    <a href="https://github.com/YashuPatel27" target="_blank"><small>GITHUB</small><strong>YashuPatel27 ↗</strong></a>
+    <a href="https://www.linkedin.com/in/yashupatel27/" target="_blank"><small>LINKEDIN</small><strong>yashupatel27 ↗</strong></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>YASHU PATEL</span><span>FUTURE AI ENGINEER</span><span>© 2026</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
